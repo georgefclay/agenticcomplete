@@ -1,5 +1,12 @@
 [
   {
+    "slug": "reading-aws-greenlight",
+    "title": "Reading AWS Greenlight against the maturity model",
+    "date": "2026-12-04",
+    "type": "applied",
+    "excerpt": "AWS swaps an AI judge for mathematical proof at the tool-call gate, which removes one disqualifier for Level 5; the docs stop at the denial, so recovery and completion remain the agent's problem."
+  },
+  {
     "slug": "right-address-wrong-page",
     "title": "The right address, the wrong page",
     "date": "2026-12-01",
