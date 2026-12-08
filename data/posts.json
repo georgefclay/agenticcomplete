@@ -1,5 +1,12 @@
 [
   {
+    "slug": "rule-binds-the-layer-that-reads-it",
+    "title": "A rule binds only the layer that reads it",
+    "date": "2026-12-08",
+    "type": "anchor",
+    "excerpt": "The ban on one model held at the drafting layer for eight weeks, then the same failure came back through the scheduler, which never read the rule."
+  },
+  {
     "slug": "reading-aws-greenlight",
     "title": "Reading AWS Greenlight against the maturity model",
     "date": "2026-12-04",
