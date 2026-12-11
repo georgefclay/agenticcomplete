@@ -1,5 +1,12 @@
 [
   {
+    "slug": "reading-red-hat-ai-3-6",
+    "title": "Reading Red Hat AI 3.6 against the maturity model",
+    "date": "2026-12-11",
+    "type": "applied",
+    "excerpt": "Red Hat's OpenShell puts walls around an agent, which the framework allows; but a wall bounds where an agent can go, not whether it finishes."
+  },
+  {
     "slug": "rule-binds-the-layer-that-reads-it",
     "title": "A rule binds only the layer that reads it",
     "date": "2026-12-08",
