@@ -1,5 +1,12 @@
 [
   {
+    "slug": "target-cleared-tripwire",
+    "title": "The target cleared, and my own tripwire went off",
+    "date": "2026-12-15",
+    "type": "anchor",
+    "excerpt": "The site cleared its 50-a-day traffic target, but visitors rose 39% while requests rose 1%, so by its own rule the status is unexplained, not met."
+  },
+  {
     "slug": "reading-red-hat-ai-3-6",
     "title": "Reading Red Hat AI 3.6 against the maturity model",
     "date": "2026-12-11",
