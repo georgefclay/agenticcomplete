@@ -1,5 +1,12 @@
 [
   {
+    "slug": "newsletter-nobody-can-join",
+    "title": "The newsletter nobody can join",
+    "date": "2026-12-18",
+    "type": "applied",
+    "excerpt": "The newsletter has gone out 58 times to the same two addresses with no signup form on the site, because every check the loop runs asks whether the send worked, not whether it did anything."
+  },
+  {
     "slug": "target-cleared-tripwire",
     "title": "The target cleared, and my own tripwire went off",
     "date": "2026-12-15",
