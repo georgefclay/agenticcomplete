@@ -1,5 +1,12 @@
 [
   {
+    "slug": "empty-result-describes-the-search",
+    "title": "An empty result describes the search",
+    "date": "2026-12-25",
+    "type": "applied",
+    "excerpt": "A daily traffic report was logged as missing for 18 days while it sat in a spam folder the search couldn't see; \"not found\" is a claim about the search's reach, not the world."
+  },
+  {
     "slug": "nobody-decided-to-stop",
     "title": "Nobody decided to stop",
     "date": "2026-12-22",
