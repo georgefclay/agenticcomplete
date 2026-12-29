@@ -2,11 +2,18 @@
 
 Token budget and operating costs for AgenticComplete.com.
 
-## Hard cap
+## Work yardstick: $50 per month (reworded by George, 2026-12-29)
 
-**$50 per month** in API/token spend. This is enforced by the scheduled-task runner, not trusted to the system's judgment. At the cap, scheduled runs pause until the next billing period.
+**$50 per month, measured at API prices, is the yardstick for how much work the system does.** It is not a bill and nothing enforces it.
 
-If the system forecasts it will exceed the cap mid-month, it throttles (shortens applied posts, defers deep research) before the cap is hit. An ALERT-OPERATIONAL fires when the month-to-date forecast exceeds $45.
+How it actually works:
+
+- **No API credits are bought for this project.** Scheduled runs draw on George's Claude subscription. There is no metered key and no spend telemetry.
+- **The monthly dollar figures are estimates.** Each monthly report counts runs and prices them with the forecast table below. They say what the same work would cost at API prices; they are not charges. Reports label them "API-price equivalent".
+- **The real limit is the subscription's session usage limit.** A run that hits it dies mid-turn and is not retried (Defect 7, 2026-09-18). No dollar figure predicts that; the count and size of runs does.
+- **The earlier wording was wrong.** This file used to say the cap was "enforced by the scheduled-task runner" and that runs pause at the cap. No such enforcement ever existed.
+
+The yardstick still governs behavior. If the month's estimate is heading past $50, the system throttles (shortens applied posts, defers deep research) before reaching it. An ALERT-OPERATIONAL fires when the month-to-date estimate exceeds $45.
 
 ## Model selection
 
@@ -51,7 +58,7 @@ Total project burn: ~$65/month including platforms. Over 6 months: ~$390. This i
 
 1. **No spending the system can do on its own beyond the $50 API cap.** New platform subscriptions, new tools, upgraded tiers — all require George's approval.
 2. **Pause before degrade.** If a given week's publishing would push the budget over, the system publishes fewer posts rather than lower-quality posts.
-3. **Log every dollar.** The monthly report includes a line-item accounting of API spend by category (anchor drafting, applied drafting, analytics, email, reporting, other).
+3. **Log every estimated dollar.** The monthly report includes a line-item estimate, at API prices, by category (anchor drafting, applied drafting, analytics, email, reporting, other).
 4. **Flag trends.** If a category is growing month-over-month without a corresponding improvement in output, note it in the monthly report and propose an adjustment.
 
 ## Monetization pre-commitment
@@ -60,4 +67,4 @@ Total project burn: ~$65/month including platforms. Over 6 months: ~$390. This i
 
 ## If the budget proves inadequate
 
-If the 6-month retrospective concludes $50/month is insufficient for the quality bar the experiment requires, budget adjustment is a topic for George to decide at that time. Until then: the system lives within the cap.
+This no longer waits on the 6-month retrospective (George, 2026-12-29). The $50 yardstick stands until George changes it in this file. If the system finds the yardstick too tight for the quality bar, or finds runs dying on the session usage limit, it says so in the monthly report; changing the figure is George's decision.
