@@ -76,7 +76,7 @@ Stated in one place so they can be referenced without hunting:
 - **Weekly silent reports, monthly silent reports, 1 / 3 / 6-month public retrospectives** by George (Publisher's Notes).
 - **Monetization:** the pre-retrospective ban was lifted by George on 2026-12-29. No monetization option exists at this point; none is introduced without George's written decision (see RULES.md).
 - **Hard content rules** per RULES.md: no mean-spirited content, no defamation, fact-based or clearly opinion, brand mentions permitted but never marketing, only George and `editor@agenticcomplete.com` as contact info.
-- **Platforms:** Beehiiv newsletter, LinkedIn Company Page, `editor@agenticcomplete.com` on Google Workspace, Plausible analytics, Google Search Console. X is skipped for cost reasons and revisited at the 6-month mark.
+- **Platforms:** Beehiiv newsletter, LinkedIn Company Page, `editor@agenticcomplete.com` on Google Workspace, Plausible analytics, Google Search Console. X is skipped; George reviews it again on 2027-02-28 (decided 2026-12-29, see STATE.md).
 - **Targets:** 50 visitors/day at day 90, 200 visitors/day at month 6, starting from effectively zero.
 
 ---
