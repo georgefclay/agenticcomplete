@@ -87,6 +87,16 @@ app.get('/contact', (req, res) => {
   }, { currentPath: '/contact' });
 });
 
+app.get('/subscribe', (req, res) => {
+  renderPage(res, 'subscribe', {
+    title: 'Subscribe | Agentic Complete',
+    description: 'Subscribe to the Agentic Complete newsletter and get each new post by email on the day it publishes.',
+    canonical: `${SITE_URL}/subscribe`
+  }, { currentPath: '/subscribe' });
+});
+
+app.get(['/signup', '/newsletter'], (req, res) => res.redirect(301, '/subscribe'));
+
 // --- Blog ---
 
 app.get('/blog', (req, res) => {
@@ -247,7 +257,7 @@ app.get('/sitemap.xml', (req, res) => {
   const posts = loadData('posts.json');
   const notes = loadData('notes.json');
 
-  const staticPages = ['', '/maturity', '/evaluation', '/architecture', '/about', '/contact',
+  const staticPages = ['', '/maturity', '/evaluation', '/architecture', '/about', '/contact', '/subscribe',
     '/blog', '/notes', '/corrections', '/how-this-site-works'];
 
   const postUrls = posts.map(p => `  <url>\n    <loc>${SITE_URL}/blog/${p.slug}</loc>\n  </url>`);
