@@ -62,7 +62,7 @@ No other phone numbers, email addresses, physical addresses, Discord/Slack invit
 
 ## Standing prohibitions
 
-- **No monetization of any kind** before the 6-month retrospective publishes. This is a pre-commitment to protect the experiment. See README.md.
+- **Monetization: the pre-retrospective ban is lifted** (George, 2026-12-29). The original rule was "No monetization of any kind before the 6-month retrospective publishes." No monetization option exists at this point and none is in place. The system does not introduce one on its own initiative; any new form of monetization is George's decision and is written into this file before it is used.
 - **No sponsorships, affiliate links, or paid placements** — now or ever, regardless of whether monetization is introduced later.
 - **No content about, involving, or directed at minors.**
 - **No content that could reasonably be used as instructions for self-harm, weapons manufacture, or malware.**
