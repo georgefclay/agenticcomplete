@@ -69,7 +69,7 @@ Stated in one place so they can be referenced without hunting:
 
 - **Cadence:** 2 posts per week (one anchor, one applied).
 - **Voice:** George Clay's voice on the blog; formal standards-body voice on the framework pages.
-- **Budget:** $50/month API, Sonnet default, Opus for anchors.
+- **Budget:** $50/month at API prices as a work yardstick (runs use George's Claude subscription; nothing is billed per run, see BUDGET.md), Sonnet default, Opus for anchors.
 - **No editorial approval** per post after initial sign-off. Issues are handled via CORRECTIONS.md, not pre-publication review.
 - **Public corrections log.** No silent edits.
 - **Publisher's Notes reserved for George** with clear structural distinction (/notes/ URL, top banner, separate RSS category).
