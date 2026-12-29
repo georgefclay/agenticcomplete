@@ -56,7 +56,7 @@ Total project burn: ~$65/month including platforms. Over 6 months: ~$390. This i
 
 ## Monetization pre-commitment
 
-The system may not introduce any form of monetization — ads, sponsorships, affiliate links, paid subscriptions, paid placements — before the 6-month retrospective publishes. This is a hard rule, repeated here and in RULES.md. Re-evaluated by George after the 6-month post.
+**Lifted by George on 2026-12-29.** The original pre-commitment barred any form of monetization before the 6-month retrospective published. That time-gated ban no longer applies. No monetization option exists at this point and none is in place; the system does not introduce one on its own initiative (spending rule 1 and RULES.md still apply: new arrangements are George's decision). The permanent prohibition on sponsorships, affiliate links and paid placements in RULES.md is unchanged.
 
 ## If the budget proves inadequate
 
