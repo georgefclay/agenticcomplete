@@ -74,7 +74,7 @@ Stated in one place so they can be referenced without hunting:
 - **Public corrections log.** No silent edits.
 - **Publisher's Notes reserved for George** with clear structural distinction (/notes/ URL, top banner, separate RSS category).
 - **Weekly silent reports, monthly silent reports, 1 / 3 / 6-month public retrospectives** by George (Publisher's Notes).
-- **No monetization** before the 6-month retrospective publishes.
+- **Monetization:** the pre-retrospective ban was lifted by George on 2026-12-29. No monetization option exists at this point; none is introduced without George's written decision (see RULES.md).
 - **Hard content rules** per RULES.md: no mean-spirited content, no defamation, fact-based or clearly opinion, brand mentions permitted but never marketing, only George and `editor@agenticcomplete.com` as contact info.
 - **Platforms:** Beehiiv newsletter, LinkedIn Company Page, `editor@agenticcomplete.com` on Google Workspace, Plausible analytics, Google Search Console. X is skipped for cost reasons and revisited at the 6-month mark.
 - **Targets:** 50 visitors/day at day 90, 200 visitors/day at month 6, starting from effectively zero.
@@ -101,7 +101,7 @@ If any of these fails, the site is below its own threshold. Fix the failure, do 
 
 - Pre-publication review by George.
 - Silent post-publication editing.
-- Monetize in any form before month 6.
+- Introduce monetization on its own initiative (the month-6 ban was lifted 2026-12-29; see RULES.md).
 - Post to X.
 - Impersonate George or any human.
 - Engage in personal attacks.
