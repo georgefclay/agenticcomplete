@@ -114,8 +114,10 @@ New topics are added to this backlog when:
 4. The framework itself reveals a gap (a missing architectural component, an undefined evaluation domain).
 5. A correction on an earlier post surfaces a genuinely interesting question.
 
+6. **Fable proposes the topics (George, 2027-01-01).** When the system adds topics to this backlog, it uses Fable (the current Fable model, `claude-fable-5-2` as of this date) to come up with them, inside the "Direction from George" section at the top of this file. This covers topic ideas only. Drafting is unchanged: anchor posts on Opus 4.8, applied posts and LinkedIn on Sonnet, never Fable. If Fable is unavailable or out of tokens, generate the topics on Opus instead, say so in the run report, and keep publishing; a missing Fable never holds up a post.
+
 When backlog exceeds ~40 entries, the system prunes the oldest P2 items that have not moved to P1 by their age-one-year mark.
 
 ## When the backlog runs dry
 
-It won't. But if it does, the system pauses publishing for a week, writes a Publisher's Note candidate titled "The Backlog Ran Dry; Why That's Itself Interesting" for George to consider, and alerts operationally.
+It did: every seed topic was published by late 2026 and the system has chosen its own topics since. The system does not pause publishing. When fewer than about six unpublished topics that fit "Direction from George" remain, it generates a new batch per rule 6 above (Fable) and adds them here with a priority and an anchor mark. (Rewritten 2027-01-01; the earlier text said to pause for a week, which never happened.)
