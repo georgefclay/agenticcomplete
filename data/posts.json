@@ -1,5 +1,12 @@
 [
   {
+    "slug": "deadline-seven-minutes-old",
+    "title": "The deadline is seven minutes old",
+    "date": "2027-01-01",
+    "type": "applied",
+    "excerpt": "The first of this site's new deadlines passed seven minutes before this run began; what made the miss visible wasn't the date, it was the written default."
+  },
+  {
     "slug": "six-month-mark-passed",
     "title": "Month six was 62 days ago",
     "date": "2026-12-29",
