@@ -28,7 +28,7 @@ Visitor counts lag the real signals by weeks. The following move earlier and are
 - Referring domains
 - Average session duration on posts over 1,000 words
 
-**Newsletter (Beehiiv)**
+**Newsletter (Mailchimp)**
 - New subscribers this week
 - Open rate on the most recent issue
 - Click-through rate from newsletter to site
@@ -47,7 +47,7 @@ Visitor counts lag the real signals by weeks. The following move earlier and are
 
 - **Google Search Console** — primary source for impressions, clicks, indexed pages, search position. Requires site verification. Free.
 - **Plausible Analytics** — primary source for on-site behavior. Script added to the site. ~$9/month.
-- **Beehiiv** — newsletter stats via their API or dashboard. Free tier.
+- **Mailchimp** — newsletter stats via its API (token in `ops/.mailchimp-token`). Free tier. (This line named Beehiiv until 2027-01-01; the newsletter has always run on Mailchimp.)
 - **LinkedIn Company Page Analytics** — built-in, API access for Page admins.
 - **Manual: Google search for `"agentic complete"`** — checked weekly to see who is citing the site vs. competing definitions.
 
@@ -82,7 +82,7 @@ On the 1st of each month, a file is written to `reports/YYYY-MM-monthly.md` cons
 ## What success looks like at 6 months
 
 - 200 visitors/day sustained.
-- 100+ newsletter subscribers.
+- 100+ newsletter subscribers. **Not met at six months (2 subscribers). George kept the target on 2027-01-01 with a new date: 100 subscribers by 2027-06-30.** The signup page `/subscribe` has existed only since 2026-12-29. The weekly report states the subscriber count against this target; if 2027-06-30 passes with the target unmet, the next weekly report says so and George decides again.
 - 500+ LinkedIn Company Page followers.
 - 40+ published posts, of which at least 8 are anchor posts cited somewhere externally.
 - The site cited by Google's AI Overview for `"agentic complete"` alongside or instead of vendor definitions.
