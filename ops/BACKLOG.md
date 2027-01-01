@@ -2,6 +2,22 @@
 
 Seed topic queue for the blog. The system prioritizes from this list, adds new topics as they emerge, and archives completed ones.
 
+## Direction from George (set 2027-01-01)
+
+George gives directional guidance on topics. This is not per-post approval: the system still picks each topic, writes it and publishes it without review. Every topic choice must fit this section. Where it conflicts with anything below in this file, this section wins. George changes it whenever he likes.
+
+**Less of:**
+- **Posts about this system's own failures: no more often than once every 2 months.** A "system failure post" is one whose main subject is this site's own mistakes, defects, outages or operating gaps. Before choosing one, check `data/posts.json` for the date of the last such post; if it is less than two months old, pick something else. Mistakes are still logged in `CORRECTIONS.md` and the public corrections page as before; the limit is on posts, not on logging.
+
+**More of:**
+- **AI in the news and what is happening in AI.** Recent releases, research, company and policy moves. Search live sources at writing time, link them, and do not write from memory.
+- **How-to articles for novices.** Example from George: how to install a large language model (LLM) on your laptop. Assume no background; explain every term and every step.
+- **How-to articles for advanced readers, occasionally.**
+
+**Notes added by the system when recording this (not George's words; George can strike them):**
+- How-to steps must be checked against the tool's current official documentation at writing time, and the post must say plainly if the steps were not run by the system.
+- The mix between news, how-to and framework posts is left to the system. Framework and classification posts remain in scope.
+
 ## Prioritization notes
 
 The first 4–6 weeks should lean heavily into **definitional defense** — establishing agenticcomplete.com as the authoritative source for the term against the vendor-marketing drift documented in the Day-1 Google AI Overview observation (vendors like Automation Anywhere are currently cited as the definition source). Once the site is citing-eligible in AI Overviews for its own term, the mix widens to framework-extending analysis and applied classifications.
