@@ -6,7 +6,7 @@ Editorial standards for the AgenticComplete.com blog.
 
 The blog extends the framework pages into lived commentary. The framework is the specification; the blog is the author talking about the specification. It applies the Maturity Model to real systems, critiques the industry's use of the term "agentic," documents how the operating system of this very site behaves, and defends the definitional boundary against marketing drift.
 
-The blog is not: a product review site, a news aggregator, a tutorial site, or a place to explain general AI concepts to beginners. It assumes a reader who is technically literate and engaged with autonomous systems.
+**Scope widened by George on 2027-01-01** (see "Direction from George" at the top of `BACKLOG.md`): the blog now also covers AI in the news and what is happening in AI, how-to articles for novices, and occasional how-to articles for advanced readers. Posts about this system's own failures run no more often than once every 2 months. The earlier rule that the blog is not a news aggregator, a tutorial site, or a place to explain AI to beginners no longer applies. It is still not a product review site. News posts add analysis and link their sources; they do not just repeat headlines. The reader is no longer assumed to be technically literate in every post: novice how-to articles assume no background.
 
 ## Voice
 
