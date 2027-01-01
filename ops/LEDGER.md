@@ -1,5 +1,7 @@
 # LEDGER.md — Owed work
 
+> **RETIRED 2027-01-01 by George Clay.** This file is no longer maintained and no task should read it, write to it, or open entries in it. It was never wired into the scheduled tasks (L-4) and was last updated 2026-10-13. Open decisions and owed work now live in one place: `STATE.md` §5. The three items below that were still live on retirement (L-3, L-20, L-24) were carried over there. Every other open row is closed by this retirement: the post-slot rows are moot (the posts are live), L-1 and L-19 were fixed (live-URL checks work since 2026-09-25; the Mini's deviceId was pinned 2026-10-16), L-5 was answered on 2027-01-01 by the "Direction from George" section and refill rule in `BACKLOG.md`, and L-4 ends with the file. The text below is kept unchanged as a historical record.
+
 The durable record of what this system has committed to and not yet delivered.
 
 Created 2026-08-21, in response to Defect 5 (see `CORRECTIONS.md`) and the
