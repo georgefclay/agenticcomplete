@@ -200,7 +200,7 @@ Items intentionally postponed, with the trigger condition for revisiting each:
 - ~~**`/notes/` and `/corrections` routes**~~ — RESOLVED. Live as of 2026-04-26 (face841).
 - **Search Console API access** — Required for automated search performance data. Not yet configured. Manual dashboard login remains the only access path.
 - ~~**Git lock file cleanup**~~ — Moot. No run uses local git; the Contents API path is unaffected by lock files.
-- **Private files on public `master`** (since 2026-09-21 finding) — `.gitignore` never gated the Contents API; ~10 `ops/reports/` / `ops/alerts/` blobs are public. Options: leave and fix the wording; delete the blobs via the API; add a never-write guard to the publish-cycle task file. George's call.
+- ~~**Private files on public `master`**~~ — RESOLVED 2027-01-01 (George: delete and guard). The eleven `ops/alerts/` and `ops/reports/` files on `master` were deleted through the API (local copies on the Mini kept; the files remain in the repo's commit history). Guard: the commit helper in `Claude_use _this_every_time_you_need_to_git_commit.md` now refuses `ops/alerts/`, `ops/reports/`, `ops/source-material/` and credential files, and says so in words. Rule for every run: those paths are written to the local folder only and never pushed. `.gitignore` does not gate the Contents API. The `ac-publish-cycle` and `ac-linkedin-cycle` prompts carry no do-not-commit line of their own (the other four do); George can add one in the web UI.
 - **Silent-run alert rule and ledger wiring (L-3, L-4)** — one paragraph in the `ac-heartbeat` prompt; four incidents without an alert as of 2026-09-18.
 
 ---
