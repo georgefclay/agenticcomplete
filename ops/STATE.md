@@ -32,7 +32,7 @@ upgraded, or fails. Stale state here causes silent failures elsewhere.
 | X / Twitter | Skipped | **Decided by George 2026-12-29: stay off X; look again on 2027-02-28.** Do not engage. See §5. |
 | Reddit | Not used | No automated posting. Manual links only if relevant, posted by George. |
 
-**Running platform cost:** ~$7/month attributable (Workspace $7 + Mailchimp $0 free tier + daily traffic emails $0). Outside the AI-token budget cap defined in `BUDGET.md`. Hosting now runs on a shared AWS EC2 box (co-hosted with George's other sites); incremental cost to this project is effectively negligible, but the box is a shared resource George pays for — confirm apportionment if it matters for accounting. Plausible is gone; not coming back unless the cost/benefit changes.
+**Running platform cost:** ~$7/month attributable (Workspace $7 + Mailchimp $0 free tier + daily traffic emails $0). Outside the AI-token budget cap defined in `BUDGET.md`. Hosting now runs on a shared AWS EC2 box (co-hosted with George's other sites); **George decided on 2027-01-01 that hosting is counted as $0 for this project**: the box exists for his other sites and this project adds nothing to the bill. Reports state hosting as $0 and do not raise apportionment again. Plausible is gone; not coming back unless the cost/benefit changes.
 
 ---
 
