@@ -25,7 +25,12 @@ def get_sha(path):
     except:
         return None
 
+# Paths that must never be pushed to the public repo (George, 2027-01-01).
+PRIVATE = ('ops/alerts/', 'ops/reports/', 'ops/source-material/', 'ops/.', 'tools/client_secret.json', 'tools/token.json')
+
 def gh_put(path, content_bytes, message):
+    if path.startswith(PRIVATE) and path != 'ops/.heartbeat':
+        raise ValueError(f'REFUSED: {path} is private and stays on the Mini only. Do not push it.')
     payload = {
         'message': message,
         'content': base64.b64encode(content_bytes).decode(),
@@ -45,6 +50,13 @@ def gh_put(path, content_bytes, message):
 # Usage — call once per file:
 gh_put('path/to/file.ext', open('/Users/george/Desktop/agenticcomplete/path/to/file.ext', 'rb').read(), 'commit message here')
 ```
+
+## Private paths: never push these (George, 2027-01-01)
+
+The GitHub API ignores `.gitignore`. The repo is public. Never push anything under
+`ops/alerts/`, `ops/reports/` or `ops/source-material/`, or any token or credential file.
+Write those files to the local folder only. The helper above refuses them; do not work
+around it with a different call. Eleven such files were removed from `master` on 2027-01-01.
 
 Each `gh_put` call creates one commit. Call it once per file that changed. That is fine.
 
