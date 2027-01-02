@@ -25,7 +25,7 @@ Alerts should be rare. A system that alerts constantly is not autonomous; a syst
 - **Heartbeat missed.** If the system has not successfully run its scheduled loop for more than 48 hours, an alert fires on recovery.
 - **Repeated task failures.** Any scheduled task that has failed 3+ consecutive runs.
 - **Site outage detected.** If a health check shows the site is unreachable.
-- **Platform auth expired.** Beehiiv, LinkedIn, Google Workspace, Plausible, or any connected service.
+- **Platform auth expired.** Mailchimp, LinkedIn, Google Workspace, or any connected service.
 - **Search Console flags.** Manual actions, security issues, significant ranking loss.
 
 ### Soft alerts (logged, not emailed)
@@ -55,6 +55,10 @@ Body contains: what happened, when, what the system has done about it, what the 
 **Operational alerts:** Continue operating if safe to do so. Log the issue. Retry where appropriate. If the alert is a budget warning, throttle publishing before the cap is hit.
 
 **Soft alerts:** Continue normal operation. The alert is a flag for the weekly and monthly reports.
+
+## Closing an alert
+
+An alert file is never deleted. When the condition is fixed, overtaken or past its date, the run that notices adds a dated banner as the first lines of the file: `> **RESOLVED YYYY-MM-DD**`, `> **RETIRED YYYY-MM-DD**` or `> **EXPIRED YYYY-MM-DD**`, with one sentence saying why. A file with no banner is open. Reports and gating checks count only files with no banner as open alerts. (Rule added 2027-01-01; banners had been in use since 2026-08-25 without a rule.)
 
 ## What the system does *not* treat as an alert
 
